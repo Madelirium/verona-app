@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.ordinefarmacisti.vr.it/turni-farmacie/",
-  "attemptedAt": "2026-11-30T15:34:27.325Z",
+  "attemptedAt": "2026-12-01T22:45:17.170Z",
   "status": "ok",
   "items": [
     {
@@ -98,24 +98,18 @@
       "sha256": "7e655a92c7b85990b14dd4136b004eeaa0b397e40f607dc40be488e52df92262",
       "count": 12,
       "extraction": "unchanged"
-    },
-    {
-      "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/11/wp21-turni-15_Dalle-ore-9.00-del-29.11.2026-alle-ore-9.00-del-01.12.2026.pdf",
-      "sha256": "b1cccaab30543384a4c4f1a328704b091bec5d33f33ca6c99723d3de64f29358",
-      "count": 13,
-      "extraction": "unchanged"
     }
   ],
   "warnings": [
-    "Coordinate non aggiornate; conservati i punti già associati. fetch failed"
+    "Coordinate non aggiornate; conservati i punti già associati. The operation was aborted due to timeout"
   ],
   "error": null,
   "preservedPrevious": false,
   "coverage": {
-    "currentPeriodId": "turno-2026-11-29T08:00:00.000Z",
-    "startsAt": "2026-11-29T08:00:00.000Z",
+    "currentPeriodId": "turno-2026-12-01T08:00:00.000Z",
+    "startsAt": "2026-12-01T08:00:00.000Z",
     "endsAt": "2027-01-02T08:00:00.000Z",
-    "remainingHours": 784
+    "remainingHours": 753
   },
   "positionStatus": "cached"
 }
