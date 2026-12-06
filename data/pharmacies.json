@@ -1,7 +1,7 @@
 {
   "source": "Ordine dei Farmacisti della Provincia di Verona",
   "sourceUrl": "https://www.ordinefarmacisti.vr.it/turni-farmacie/",
-  "checkedAt": "2026-12-05T13:27:44.750Z",
+  "checkedAt": "2026-12-06T13:36:48.495Z",
   "status": "ok",
   "parserVersion": 1,
   "positionStatus": "cached",
@@ -17,7 +17,7 @@
       "startsAt": "2026-12-05T08:00:00.000Z",
       "endsAt": "2026-12-07T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-03_Dalle-ore-9.00-del-05.12.2026-alle-ore-9.00-del-07.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-0afa71d146711b24",
@@ -29,7 +29,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-32c4e2065cc757e4",
@@ -41,7 +41,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-a33093ec6e323180",
@@ -53,7 +53,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3c88db88e7ad3e7b",
@@ -65,7 +65,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-09a914a63f4bd8ed",
@@ -77,7 +77,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d6c2e70f9b1eaa9d",
@@ -89,7 +89,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-60f1a1bef501991b",
@@ -101,7 +101,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-206ebf8123b1d720",
@@ -113,7 +113,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-e82909b322726c5a",
@@ -125,7 +125,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-4eb476713c0119d6",
@@ -137,7 +137,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-93fd85a175785602",
@@ -149,7 +149,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-9387df9681eda3c4",
@@ -161,7 +161,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-8b6ba62b55c37b43",
@@ -173,7 +173,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "5f8ddd5b257ff222ce5cf699095445cbc55a20f8fd99250fa727fa525eeddb7e"
@@ -183,7 +183,7 @@
       "startsAt": "2026-12-07T08:00:00.000Z",
       "endsAt": "2026-12-09T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-04_Dalle-ore-9.00-del-07.12.2026-alle-ore-9.00-del-09.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-45ca3bd481a5ebc2",
@@ -202,7 +202,7 @@
             "match": "unique-phone",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-8b61b80c0c7e0b86",
@@ -221,7 +221,7 @@
             "match": "unique-phone",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-232daf11542f2127",
@@ -233,7 +233,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-cbb43dde9fe27857",
@@ -252,7 +252,7 @@
             "match": "unique-address-city",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-fdd3a59a2011e93c",
@@ -264,7 +264,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-7974ca2fcf00d676",
@@ -276,7 +276,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-0b6e57817d895edf",
@@ -295,7 +295,7 @@
             "match": "unique-address-city",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-2c8a7f9332c37d4a",
@@ -307,7 +307,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-548c03a85e8123c2",
@@ -326,7 +326,7 @@
             "match": "unique-address-city",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-78c3391692bf887b",
@@ -345,7 +345,7 @@
             "match": "unique-address-city",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-0edf8fade16c5c53",
@@ -364,7 +364,7 @@
             "match": "unique-address-city",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-f0a1b024e0f3d28e",
@@ -376,7 +376,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "5915e1ddb1ce3d58abc6d4e9a4f272f1e1cabc0bfb4c776d83f615b33fb5605c"
@@ -386,7 +386,7 @@
       "startsAt": "2026-12-09T08:00:00.000Z",
       "endsAt": "2026-12-11T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-05_Dalle-ore-9.00-del-09.12.2026-alle-ore-9.00-del-11.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-fa6bf1f1be25d449",
@@ -398,7 +398,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-1e4b469ec64c9ee8",
@@ -410,7 +410,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-69d0a00ce5c168fc",
@@ -422,7 +422,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-9039579975c8bcd6",
@@ -441,7 +441,7 @@
             "match": "unique-phone",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-ab5950db0f1308cd",
@@ -453,7 +453,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-e1e30cbb36f4def1",
@@ -465,7 +465,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-45023dc2528391e3",
@@ -484,7 +484,7 @@
             "match": "unique-address-city",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-87b148bea1fc0430",
@@ -496,7 +496,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-6b2938e167a5a618",
@@ -508,7 +508,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-88776f5c52de8f1b",
@@ -520,7 +520,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-066af712a145ab50",
@@ -539,7 +539,7 @@
             "match": "unique-phone",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d579f1d8d1287b1d",
@@ -551,7 +551,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "05143af992e781b6463893164fdfb754f8d0327350d2c49ba468b6d09a3cef32"
@@ -561,7 +561,7 @@
       "startsAt": "2026-12-11T08:00:00.000Z",
       "endsAt": "2026-12-13T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-06_Dalle-ore-9.00-del-11.12.2026-alle-ore-9.00-del-13.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-9cd3dcc46a54889d",
@@ -580,7 +580,7 @@
             "match": "unique-address-city",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-30f3741d72b1c4cf",
@@ -592,7 +592,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-dfc4ff45ebf1aa3f",
@@ -604,7 +604,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-e44fe7d29b6a5070",
@@ -616,7 +616,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-0fbc67c11938c388",
@@ -628,7 +628,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-da7f6fb712d80bc8",
@@ -640,7 +640,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-938dbf06d0ab118a",
@@ -652,7 +652,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-befa61eb42335b58",
@@ -664,7 +664,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d8bb216cfb6eee45",
@@ -676,7 +676,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-29a507790c198edd",
@@ -695,7 +695,7 @@
             "match": "unique-address-city",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-5c80b475a72106de",
@@ -707,7 +707,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-9dc4474a44a2a45a",
@@ -726,7 +726,7 @@
             "match": "unique-phone",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-1d9fda038940d88f",
@@ -738,7 +738,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "f5184ee3734a20cdc1274363f0cf9959025870ecb38b63d37d0616de0916c8b6"
@@ -748,7 +748,7 @@
       "startsAt": "2026-12-13T08:00:00.000Z",
       "endsAt": "2026-12-15T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-07_Dalle-ore-9.00-del-13.12.2026-alle-ore-9.00-del-15.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-003894df7453f810",
@@ -760,7 +760,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-ec7a9a8f9324d680",
@@ -772,7 +772,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-31866ac5245a9cf2",
@@ -784,7 +784,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-f03c54a63300f6b7",
@@ -803,7 +803,7 @@
             "match": "unique-phone",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-57268387c392493f",
@@ -815,7 +815,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-5abebb0c2cc1a6e4",
@@ -834,7 +834,7 @@
             "match": "unique-phone",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-e848ca29f3c0f145",
@@ -853,7 +853,7 @@
             "match": "unique-phone",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d3c14bb56ceb982c",
@@ -872,7 +872,7 @@
             "match": "unique-address-city",
             "checkedAt": "2026-10-22T06:27:39.493Z"
           },
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-49ca8719a1524b00",
@@ -884,7 +884,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-1accf3472a373c26",
@@ -896,7 +896,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-af48cce51d98fc19",
@@ -908,7 +908,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d82431fa16a40b6f",
@@ -920,7 +920,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "b44831e2798e90dd6ec6d0e05365ed539c32f43779155fdd4fac4b18831ffe12"
@@ -930,7 +930,7 @@
       "startsAt": "2026-12-15T08:00:00.000Z",
       "endsAt": "2026-12-17T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-08_Dalle-ore-9.00-del-15.12.2026-alle-ore-9.00-del-17.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-44f0006a18d4b544",
@@ -942,7 +942,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-4fb0419ef5560e69",
@@ -954,7 +954,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-287ea3322d4796e2",
@@ -966,7 +966,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-f36f809b60b58ee7",
@@ -978,7 +978,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3435b53dd38e7950",
@@ -990,7 +990,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-154fedd7c2eae722",
@@ -1002,7 +1002,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-aee16ec0581c63c9",
@@ -1014,7 +1014,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-6c26dfc857f86e50",
@@ -1026,7 +1026,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-c1ad2ac2522fd103",
@@ -1038,7 +1038,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-8ac8c791764ebd7d",
@@ -1050,7 +1050,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-0824a1c6a7ed1756",
@@ -1062,7 +1062,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3d96b7ae766507eb",
@@ -1074,7 +1074,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "6ec3ef4d6251aa843b88b1578235317bd4749bb08fee2346949746d5f22d7aa3"
@@ -1084,7 +1084,7 @@
       "startsAt": "2026-12-17T08:00:00.000Z",
       "endsAt": "2026-12-19T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-09_Dalle-ore-9.00-del-17.12.2026-alle-ore-9.00-del-19.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-e8b6b9878bc0406a",
@@ -1096,7 +1096,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3df779b80fbc3736",
@@ -1108,7 +1108,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-5a1a25c2efb836dd",
@@ -1120,7 +1120,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-9b3f54ae90345395",
@@ -1132,7 +1132,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-15d4cd0a07df7635",
@@ -1144,7 +1144,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-6da5b18211922953",
@@ -1156,7 +1156,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-5a9059ca2385d194",
@@ -1168,7 +1168,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-e7062dc8c8fe75e8",
@@ -1180,7 +1180,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-f6506004e1b79023",
@@ -1192,7 +1192,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-20b986e74686f834",
@@ -1204,7 +1204,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-ed1b5eeb37724699",
@@ -1216,7 +1216,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-0738d0b8730dc44a",
@@ -1228,7 +1228,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "16c3a812768cd68786d6b2daee9610332efe3835a0fed5353638a87ec3ec0093"
@@ -1238,7 +1238,7 @@
       "startsAt": "2026-12-19T08:00:00.000Z",
       "endsAt": "2026-12-21T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-10_Dalle-ore-9.00-del-19.12.2026-alle-ore-9.00-del-21.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-b82697e11353c2a8",
@@ -1250,7 +1250,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-1da56e1ed6a03b42",
@@ -1262,7 +1262,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3d4519f5604c4924",
@@ -1274,7 +1274,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-765a6cfdbedd013a",
@@ -1286,7 +1286,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-0b946745a4df2d7b",
@@ -1298,7 +1298,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-1343c4788f52d6af",
@@ -1310,7 +1310,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-51ba6335c46596e5",
@@ -1322,7 +1322,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-441a8db1824cb6eb",
@@ -1334,7 +1334,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-b81718835802e666",
@@ -1346,7 +1346,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-41a2e61db949e27c",
@@ -1358,7 +1358,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-2487fedf242a2726",
@@ -1370,7 +1370,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3e3a760de352d8a9",
@@ -1382,7 +1382,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-4d1b662c6315e5b9",
@@ -1394,7 +1394,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-f1dea93a1a4e500a",
@@ -1406,7 +1406,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "6c079f58029cfa20f54cbf51ed06fb0901127c7c3bbb8c51636e79cc9d98d1d3"
@@ -1416,7 +1416,7 @@
       "startsAt": "2026-12-21T08:00:00.000Z",
       "endsAt": "2026-12-23T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-11_Dalle-ore-9.00-del-21.12.2026-alle-ore-9.00-del-23.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-05ca04ba8e7bedea",
@@ -1428,7 +1428,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-da6ce03422c034a6",
@@ -1440,7 +1440,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3835a1d5bd0d6ec0",
@@ -1452,7 +1452,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-955c8cfde6006ab9",
@@ -1464,7 +1464,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-7dc8cda5ebd60149",
@@ -1476,7 +1476,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-1123b0b33652cc4f",
@@ -1488,7 +1488,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-e10365eb51476f6c",
@@ -1500,7 +1500,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-cfd306235a2ba888",
@@ -1512,7 +1512,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-99106924017332e8",
@@ -1524,7 +1524,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-c07f3d0aa9be4e59",
@@ -1536,7 +1536,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-1edfbf918cde2435",
@@ -1548,7 +1548,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-1af654f3dd10a27e",
@@ -1560,7 +1560,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-b4008079cc073197",
@@ -1572,7 +1572,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "d468a7be445c47c86f18fab39c7a8267ac957792f6132d71548233bc60af23c0"
@@ -1582,7 +1582,7 @@
       "startsAt": "2026-12-23T08:00:00.000Z",
       "endsAt": "2026-12-25T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-12_Dalle-ore-9.00-del-23.12.2026-alle-ore-9.00-del-25.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-a66a31be4216c190",
@@ -1594,7 +1594,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-fcfd74eaccab1856",
@@ -1606,7 +1606,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-4c9e1c3f074e1802",
@@ -1618,7 +1618,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-fa88bad42f6a9273",
@@ -1630,7 +1630,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-b4f3f07b728163b8",
@@ -1642,7 +1642,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-9dca37bcaefe4e38",
@@ -1654,7 +1654,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-5045d442b35df3d5",
@@ -1666,7 +1666,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-24b6aa245294d3fc",
@@ -1678,7 +1678,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-2f59a5f280509e05",
@@ -1690,7 +1690,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-08cd7d88e08af179",
@@ -1702,7 +1702,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-378ad51d0f7fe7e4",
@@ -1714,7 +1714,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-a43f3fe5829bbf37",
@@ -1726,7 +1726,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-7caef35c9862dfa9",
@@ -1738,7 +1738,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "0f89f3d99bdf0a0b1a4ed9b39439f5688c40511eff6194269474d98583fe1d8f"
@@ -1748,7 +1748,7 @@
       "startsAt": "2026-12-25T08:00:00.000Z",
       "endsAt": "2026-12-27T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-13_Dalle-ore-9.00-del-25.12.2026-alle-ore-9.00-del-27.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-37d42daa9cb785e0",
@@ -1760,7 +1760,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3229ff8d8944e07e",
@@ -1772,7 +1772,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-a352c4745b59cf9c",
@@ -1784,7 +1784,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-5bfec0d480170cae",
@@ -1796,7 +1796,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3d89bcd29d96a188",
@@ -1808,7 +1808,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-2fb13d638318116a",
@@ -1820,7 +1820,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-b55be59afc0bb559",
@@ -1832,7 +1832,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-f13412dc428cf900",
@@ -1844,7 +1844,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-90eca884e195bde4",
@@ -1856,7 +1856,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-dc65ef77f674b774",
@@ -1868,7 +1868,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-353ecec54ba89d9b",
@@ -1880,7 +1880,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d8cba50e739ea815",
@@ -1892,7 +1892,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d1c922d5fdeb305e",
@@ -1904,7 +1904,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "e013fc59f81c25ae3573d90592907f041f14c45e90dc5571424344f6b3f7eae8"
@@ -1914,7 +1914,7 @@
       "startsAt": "2026-12-27T08:00:00.000Z",
       "endsAt": "2026-12-29T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-14_Dalle-ore-9.00-del-27.12.2026-alle-ore-9.00-del-29.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-fa9ad2ae1aca3fb0",
@@ -1926,7 +1926,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-099b3560ffc5031a",
@@ -1938,7 +1938,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d0c45b4394d0a00a",
@@ -1950,7 +1950,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-640c58694b73a940",
@@ -1962,7 +1962,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-771e68922afb438d",
@@ -1974,7 +1974,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-ec84029733a26f93",
@@ -1986,7 +1986,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-3b9e1d4a133ffb42",
@@ -1998,7 +1998,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-8e459cd3f195a88c",
@@ -2010,7 +2010,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-718d6a8bb6ae07fa",
@@ -2022,7 +2022,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d8ccc70106a78d9a",
@@ -2034,7 +2034,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-bb202118a7d528cd",
@@ -2046,7 +2046,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-06063cf22800bc68",
@@ -2058,7 +2058,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "f9e7ba2cd297994f5c947bfc53e5087f459429dd7385c04785f368264ae3d0c9"
@@ -2068,7 +2068,7 @@
       "startsAt": "2026-12-29T08:00:00.000Z",
       "endsAt": "2026-12-31T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-15_Dalle-ore-9.00-del-29.12.2026-alle-ore-9.00-del-31.12.2026.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-95a6044cad39ed74",
@@ -2080,7 +2080,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-96ca5104d02e1be4",
@@ -2092,7 +2092,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-49bb818d6ece5225",
@@ -2104,7 +2104,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-5e7ee992e8cc8a35",
@@ -2116,7 +2116,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-5b4caae330715205",
@@ -2128,7 +2128,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-f3953f5f39a2c8df",
@@ -2140,7 +2140,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-47a54a89ff136d16",
@@ -2152,7 +2152,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-c8d56da7f12e944a",
@@ -2164,7 +2164,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-e4c6687a08b4f8f2",
@@ -2176,7 +2176,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-244dc7923a802143",
@@ -2188,7 +2188,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-cb0ec754f55c49ef",
@@ -2200,7 +2200,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-ded1409c697e47ad",
@@ -2212,7 +2212,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-389aa95d763a326f",
@@ -2224,7 +2224,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "1d104505fb84f22e9022a6d49b1118196e56bddfb89207aa01eed479a05a6dc4"
@@ -2234,7 +2234,7 @@
       "startsAt": "2026-12-31T08:00:00.000Z",
       "endsAt": "2027-01-02T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-16_Dalle-ore-9.00-del-31.12.2026-alle-ore-9.00-del-02.01.2027.pdf",
-      "checkedAt": "2026-12-05T13:27:44.750Z",
+      "checkedAt": "2026-12-06T13:36:48.495Z",
       "items": [
         {
           "id": "pharmacy-b565189217ede54c",
@@ -2246,7 +2246,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-433af01596e38bc7",
@@ -2258,7 +2258,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-50c1e77d4f4b0aed",
@@ -2270,7 +2270,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-c8e0f9afbe26b229",
@@ -2282,7 +2282,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-7a2ad1f3f02b7e8b",
@@ -2294,7 +2294,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-928268a0980bb2ad",
@@ -2306,7 +2306,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-4128f0a3e336d66e",
@@ -2318,7 +2318,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-7d14b021f6dc665c",
@@ -2330,7 +2330,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-be4cc83eb8918f04",
@@ -2342,7 +2342,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-ea7d39e77d60999f",
@@ -2354,7 +2354,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-d212558ce71b6023",
@@ -2366,7 +2366,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         },
         {
           "id": "pharmacy-1fb587fe32ddb544",
@@ -2378,7 +2378,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-05T13:27:44.750Z"
+          "checkedAt": "2026-12-06T13:36:48.495Z"
         }
       ],
       "sha256": "7e655a92c7b85990b14dd4136b004eeaa0b397e40f607dc40be488e52df92262"
