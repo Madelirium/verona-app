@@ -1,22 +1,21 @@
 {
-  "checkedAt": "2026-12-08T22:00:20.255Z",
-  "from": "2026-09-09",
-  "to": "2026-12-08",
+  "checkedAt": "2026-12-09T06:49:55.346Z",
+  "from": "2026-09-10",
+  "to": "2026-12-09",
   "scope": "Prime due pagine per fonte, pubblicazioni negli ultimi 90 giorni. Non è un archivio completo.",
   "sources": [
     {
       "source": "notizie",
       "status": "ok",
       "count": 48,
-      "lastSuccessAt": "2026-12-08T22:00:20.255Z"
+      "lastSuccessAt": "2026-12-09T06:49:55.346Z"
     },
     {
       "source": "avvisi",
-      "status": "error",
-      "error": "fetch failed",
-      "retained": 16,
-      "lastSuccessAt": "2026-12-08T15:34:39.435Z"
+      "status": "ok",
+      "count": 16,
+      "lastSuccessAt": "2026-12-09T06:49:55.346Z"
     }
   ],
-  "status": "partial"
+  "status": "ok"
 }
