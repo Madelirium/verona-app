@@ -1,14 +1,8 @@
 {
   "sourceUrl": "https://www.ordinefarmacisti.vr.it/turni-farmacie/",
-  "attemptedAt": "2026-12-10T19:48:31.285Z",
+  "attemptedAt": "2026-12-11T21:00:34.564Z",
   "status": "ok",
   "items": [
-    {
-      "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-05_Dalle-ore-9.00-del-09.12.2026-alle-ore-9.00-del-11.12.2026.pdf",
-      "sha256": "05143af992e781b6463893164fdfb754f8d0327350d2c49ba468b6d09a3cef32",
-      "count": 12,
-      "extraction": "unchanged"
-    },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-06_Dalle-ore-9.00-del-11.12.2026-alle-ore-9.00-del-13.12.2026.pdf",
       "sha256": "f5184ee3734a20cdc1274363f0cf9959025870ecb38b63d37d0616de0916c8b6",
@@ -79,91 +73,91 @@
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/01_Dalle-ore-9.00-del-02.01.2027-alle-ore-9.00-del-04.01.2027.pdf",
       "sha256": "324bc82c28bd80a7d132684390913bc6b4216a9ca3d101c6e2823488b4e9d618",
       "count": 12,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/02_Dalle-ore-9.00-del-04.01.2027-alle-ore-9.00-del-06.01.2027.pdf",
       "sha256": "5f56f934449e54b8be0dc154ff30aa86784ebc317ef4987d49851a604cf3cae9",
       "count": 13,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/03_Dalle-ore-9.00-del-06.01.2027-alle-ore-9.00-del-08.01.2027.pdf",
       "sha256": "d343d395f5399c147bad8d7990c342ee65871335c4dc0a6e9493f11795ef3ebf",
       "count": 13,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/04_Dalle-ore-9.00-del-08.01.2027-alle-ore-9.00-del-10.01.2027.pdf",
       "sha256": "e1c7c7ee5efe979073664b7ab53c353d6d124e573ef85188560d666787efc4a3",
       "count": 12,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/05_Dalle-ore-9.00-del-10.01.2027-alle-ore-9.00-del-12.01.2027.pdf",
       "sha256": "8dad1a5b4670650165e18d2871409eb1a97e8a16b867323af5703792b41090ce",
       "count": 13,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/06_Dalle-ore-9.00-del-12.01.2027-alle-ore-9.00-del-14.01.2027.pdf",
       "sha256": "ef0072464b02e641778954da69cf2f1b16692ca8e1147e49c59d5eb5f079ce92",
       "count": 13,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/07_Dalle-ore-9.00-del-14.01.2027-alle-ore-9.00-del-16.01.2027.pdf",
       "sha256": "3d978975786cf4b6db74c5a9f495842fddb7ace3f8e943cb6158346d05e45bd9",
       "count": 12,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/08_Dalle-ore-9.00-del-16.01.2027-alle-ore-9.00-del-18.01.2027.pdf",
       "sha256": "912be876a290ddc5392e69869587a1e16ec98ee1aafd6980bf5660abe4dd48f8",
       "count": 12,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/09_Dalle-ore-9.00-del-18.01.2027-alle-ore-9.00-del-20.01.2027.pdf",
       "sha256": "e18fabbf07ee716a6d6060d60fc3c70083a2b87e07e6d11d913da67dcb41593a",
       "count": 13,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/10_Dalle-ore-9.00-del-20.01.2027-alle-ore-9.00-del-22.01.2027.pdf",
       "sha256": "b0a333481699f3798767eaef20f460eb1bc8cd927d1422b7418479e4395dea62",
       "count": 12,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/11_Dalle-ore-9.00-del-22.01.2027-alle-ore-9.00-del-24.01.2027.pdf",
       "sha256": "7d51b0fd8d8094c639dec4caf0d2b1ed1774db252d1f03009f8078147be2775d",
       "count": 12,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/12_Dalle-ore-9.00-del-24.01.2027-alle-ore-9.00-del-26.01.2027.pdf",
       "sha256": "a899a95c268551d901f3bd3dccd37bbbe7582fe4bcfeb0b808509a3fa9a8f3b5",
       "count": 13,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/13_Dalle-ore-9.00-del-26.01.2027-alle-ore-9.00-del-28.01.2027.pdf",
       "sha256": "8dbf863aadf66196e84cfa5a50fae5670368b1c44a13b79009e0119626d16b2f",
       "count": 12,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/14_Dalle-ore-9.00-del-28.01.2027-alle-ore-9.00-del-30.01.2027.pdf",
       "sha256": "28a4b6972ccd56af0947cdcc95635398d86d1df7f6c3f17f69cb2080d28f45a4",
       "count": 12,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/15_Dalle-ore-9.00-del-30.01.2027-alle-ore-9.00-del-01.02.2027.pdf",
       "sha256": "3d5ded738943df119bbc266208cb3139742966a673b0eeae7f555fa28784452d",
       "count": 12,
-      "extraction": "parsed"
+      "extraction": "unchanged"
     }
   ],
   "warnings": [
@@ -172,10 +166,10 @@
   "error": null,
   "preservedPrevious": false,
   "coverage": {
-    "currentPeriodId": "turno-2026-12-09T08:00:00.000Z",
-    "startsAt": "2026-12-09T08:00:00.000Z",
+    "currentPeriodId": "turno-2026-12-11T08:00:00.000Z",
+    "startsAt": "2026-12-11T08:00:00.000Z",
     "endsAt": "2027-02-01T08:00:00.000Z",
-    "remainingHours": 1260
+    "remainingHours": 1234
   },
   "positionStatus": "cached"
 }
