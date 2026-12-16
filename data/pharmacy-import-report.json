@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.ordinefarmacisti.vr.it/turni-farmacie/",
-  "attemptedAt": "2026-12-16T00:28:41.360Z",
+  "attemptedAt": "2026-12-16T15:29:53.084Z",
   "status": "ok",
   "items": [
     {
@@ -149,7 +149,7 @@
     }
   ],
   "warnings": [
-    "Coordinate non aggiornate; conservati i punti già associati. HTTP 502 dalla fonte overpass-api.de"
+    "Coordinate non aggiornate; conservati i punti già associati. The operation was aborted due to timeout"
   ],
   "error": null,
   "preservedPrevious": false,
@@ -157,7 +157,7 @@
     "currentPeriodId": "turno-2026-12-15T08:00:00.000Z",
     "startsAt": "2026-12-15T08:00:00.000Z",
     "endsAt": "2027-02-01T08:00:00.000Z",
-    "remainingHours": 1135
+    "remainingHours": 1120
   },
   "positionStatus": "cached"
 }
