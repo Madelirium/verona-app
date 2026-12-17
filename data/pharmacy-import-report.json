@@ -1,14 +1,8 @@
 {
   "sourceUrl": "https://www.ordinefarmacisti.vr.it/turni-farmacie/",
-  "attemptedAt": "2026-12-16T15:29:53.084Z",
+  "attemptedAt": "2026-12-17T11:03:36.451Z",
   "status": "ok",
   "items": [
-    {
-      "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-08_Dalle-ore-9.00-del-15.12.2026-alle-ore-9.00-del-17.12.2026.pdf",
-      "sha256": "6ec3ef4d6251aa843b88b1578235317bd4749bb08fee2346949746d5f22d7aa3",
-      "count": 12,
-      "extraction": "unchanged"
-    },
     {
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-09_Dalle-ore-9.00-del-17.12.2026-alle-ore-9.00-del-19.12.2026.pdf",
       "sha256": "16c3a812768cd68786d6b2daee9610332efe3835a0fed5353638a87ec3ec0093",
@@ -154,10 +148,10 @@
   "error": null,
   "preservedPrevious": false,
   "coverage": {
-    "currentPeriodId": "turno-2026-12-15T08:00:00.000Z",
-    "startsAt": "2026-12-15T08:00:00.000Z",
+    "currentPeriodId": "turno-2026-12-17T08:00:00.000Z",
+    "startsAt": "2026-12-17T08:00:00.000Z",
     "endsAt": "2027-02-01T08:00:00.000Z",
-    "remainingHours": 1120
+    "remainingHours": 1100
   },
   "positionStatus": "cached"
 }
