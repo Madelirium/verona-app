@@ -1,11 +1,11 @@
 {
   "source": "Ordine dei Farmacisti della Provincia di Verona",
   "sourceUrl": "https://www.ordinefarmacisti.vr.it/turni-farmacie/",
-  "checkedAt": "2026-12-17T11:03:36.451Z",
+  "checkedAt": "2026-12-19T10:08:33.863Z",
   "status": "ok",
   "parserVersion": 1,
-  "positionStatus": "cached",
-  "positionsCheckedAt": "2026-10-22T06:27:39.493Z",
+  "positionStatus": "ok",
+  "positionsCheckedAt": "2026-12-19T10:08:33.863Z",
   "scope": "Turni verificati nei PDF pubblicati dall’Ordine. Nessuna apertura in tempo reale o modalità su chiamata dedotta.",
   "license": "Nessuna licenza aperta dichiarata per i PDF. Indice fattuale derivato con attribuzione; originali non ripubblicati.",
   "positionLicense": "OpenStreetMap contributors · ODbL 1.0",
@@ -13,165 +13,11 @@
   "farmamiaUrl": "https://farmamiaverona.it/",
   "periods": [
     {
-      "id": "turno-2026-12-17T08:00:00.000Z",
-      "startsAt": "2026-12-17T08:00:00.000Z",
-      "endsAt": "2026-12-19T08:00:00.000Z",
-      "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-09_Dalle-ore-9.00-del-17.12.2026-alle-ore-9.00-del-19.12.2026.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
-      "items": [
-        {
-          "id": "pharmacy-e8b6b9878bc0406a",
-          "name": "SANTA TOSCANA SRL",
-          "address": "PIAZZA XVI OTTOBRE 31",
-          "city": "VERONA",
-          "locality": "VERONETTA",
-          "phone": "045591723",
-          "scope": "city",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-3df779b80fbc3736",
-          "name": "FIDES SNC",
-          "address": "VIA V. VENETO 43",
-          "city": "CASALEONE",
-          "locality": "",
-          "phone": "0442330731",
-          "scope": "province",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-5a1a25c2efb836dd",
-          "name": "LUGAGNANO SAS",
-          "address": "VIA PELACANE 16 A",
-          "city": "SONA",
-          "locality": "LUGAGNANO",
-          "phone": "045514029",
-          "scope": "province",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-9b3f54ae90345395",
-          "name": "COMUNALE GOLOSINE",
-          "address": "VIA PO 8",
-          "city": "VERONA",
-          "locality": "VERONA",
-          "phone": "045956920",
-          "scope": "city",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-15d4cd0a07df7635",
-          "name": "GIAROLO",
-          "address": "VIA A. FEDELI 50",
-          "city": "VERONA",
-          "locality": "SAN MICHELE EX.",
-          "phone": "045976588",
-          "scope": "city",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-6da5b18211922953",
-          "name": "PACI",
-          "address": "P.ZZA GILARDONI 4 Ang.v.Marconi",
-          "city": "CASTEL D'AZZANO",
-          "locality": "",
-          "phone": "0458520337",
-          "scope": "province",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-5a9059ca2385d194",
-          "name": "FARMACIA SANTA MARIA - FMP di MARCHESINI PAOLO",
-          "address": "VIA I° MAGGIO 8 A",
-          "city": "ZEVIO",
-          "locality": "S. MARIA",
-          "phone": "0456050619",
-          "scope": "province",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-e7062dc8c8fe75e8",
-          "name": "COMUNALE DI ALBAREDO D'ADIGE di NEO FARMA 20 SRL",
-          "address": "VIA GENNARI 28",
-          "city": "ALBAREDO D'ADIGE",
-          "locality": "CORIANO VERONESE",
-          "phone": "0457025496",
-          "scope": "province",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-f6506004e1b79023",
-          "name": "SAN BIAGIO",
-          "address": "VIA STRA' 47",
-          "city": "COLOGNOLA AI COLLI",
-          "locality": "",
-          "phone": "0458943364",
-          "scope": "province",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-20b986e74686f834",
-          "name": "DEI COLLI VERONESI SAS",
-          "address": "VIALE EUROPA 3",
-          "city": "NEGRAR",
-          "locality": "",
-          "phone": "0457502384",
-          "scope": "province",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-ed1b5eeb37724699",
-          "name": "SANTA CATERINA SNC DEI DOTTORI RICCI ANGELO E SANTUCCI ANTONELLA",
-          "address": "VIA PALMINO E SILVINO STOPPELE 25 B",
-          "city": "VERONA",
-          "locality": "PORTO S. PANCRAZIO",
-          "phone": "045530469",
-          "scope": "city",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        },
-        {
-          "id": "pharmacy-0738d0b8730dc44a",
-          "name": "NAPOLEONE SAS",
-          "address": "VIA NAPOLEONE 26",
-          "city": "SANT'AMBROGIO VALP.",
-          "locality": "PONTON",
-          "phone": "0458324509",
-          "scope": "province",
-          "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
-        }
-      ],
-      "sha256": "16c3a812768cd68786d6b2daee9610332efe3835a0fed5353638a87ec3ec0093"
-    },
-    {
       "id": "turno-2026-12-19T08:00:00.000Z",
       "startsAt": "2026-12-19T08:00:00.000Z",
       "endsAt": "2026-12-21T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-10_Dalle-ore-9.00-del-19.12.2026-alle-ore-9.00-del-21.12.2026.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-b82697e11353c2a8",
@@ -183,7 +29,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1da56e1ed6a03b42",
@@ -195,7 +41,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3d4519f5604c4924",
@@ -207,7 +53,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-765a6cfdbedd013a",
@@ -219,7 +65,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-0b946745a4df2d7b",
@@ -231,7 +77,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1343c4788f52d6af",
@@ -242,8 +88,15 @@
           "phone": "045562869",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4507171,
+            "lon": 10.9587575,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/2344126209",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-51ba6335c46596e5",
@@ -254,8 +107,15 @@
           "phone": "045540290",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3866588,
+            "lon": 10.9967767,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/5174114392",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-441a8db1824cb6eb",
@@ -266,8 +126,15 @@
           "phone": "045956555",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4174517,
+            "lon": 10.9624698,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3890483793",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-b81718835802e666",
@@ -278,8 +145,15 @@
           "phone": "0442600212",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.1974438,
+            "lon": 11.3159133,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3948169302",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-41a2e61db949e27c",
@@ -291,7 +165,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-2487fedf242a2726",
@@ -303,7 +177,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3e3a760de352d8a9",
@@ -315,7 +189,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-4d1b662c6315e5b9",
@@ -327,7 +201,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f1dea93a1a4e500a",
@@ -338,8 +212,15 @@
           "phone": "0458326569",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4296287,
+            "lon": 11.0604004,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553780465",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "6c079f58029cfa20f54cbf51ed06fb0901127c7c3bbb8c51636e79cc9d98d1d3"
@@ -349,7 +230,7 @@
       "startsAt": "2026-12-21T08:00:00.000Z",
       "endsAt": "2026-12-23T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-11_Dalle-ore-9.00-del-21.12.2026-alle-ore-9.00-del-23.12.2026.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-05ca04ba8e7bedea",
@@ -360,8 +241,15 @@
           "phone": "0458102588",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4522682,
+            "lon": 10.9658348,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1846497426",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-da6ce03422c034a6",
@@ -372,8 +260,15 @@
           "phone": "045595646",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4407187,
+            "lon": 11.0086826,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1460900829",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3835a1d5bd0d6ec0",
@@ -385,7 +280,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-955c8cfde6006ab9",
@@ -397,7 +292,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-7dc8cda5ebd60149",
@@ -408,8 +303,15 @@
           "phone": "0456615769",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3378133,
+            "lon": 11.2439577,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3930122502",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1123b0b33652cc4f",
@@ -420,8 +322,15 @@
           "phone": "0457300148",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.2734767,
+            "lon": 11.0068597,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3884967272",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-e10365eb51476f6c",
@@ -432,8 +341,15 @@
           "phone": "0457210007",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.5471117,
+            "lon": 10.7274877,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/8717932298",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-cfd306235a2ba888",
@@ -445,7 +361,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-99106924017332e8",
@@ -457,7 +373,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-c07f3d0aa9be4e59",
@@ -468,8 +384,15 @@
           "phone": "0458621045",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4068637,
+            "lon": 10.9320466,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553720148",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1edfbf918cde2435",
@@ -481,7 +404,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1af654f3dd10a27e",
@@ -493,7 +416,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-b4008079cc073197",
@@ -504,8 +427,15 @@
           "phone": "0456580416",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4965054,
+            "lon": 11.0343884,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553777430",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "d468a7be445c47c86f18fab39c7a8267ac957792f6132d71548233bc60af23c0"
@@ -515,7 +445,7 @@
       "startsAt": "2026-12-23T08:00:00.000Z",
       "endsAt": "2026-12-25T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-12_Dalle-ore-9.00-del-23.12.2026-alle-ore-9.00-del-25.12.2026.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-a66a31be4216c190",
@@ -527,7 +457,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-fcfd74eaccab1856",
@@ -538,8 +468,15 @@
           "phone": "045982329",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4258525,
+            "lon": 11.1372244,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1908568744",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-4c9e1c3f074e1802",
@@ -551,7 +488,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-fa88bad42f6a9273",
@@ -563,7 +500,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-b4f3f07b728163b8",
@@ -574,8 +511,15 @@
           "phone": "0457200039",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.599518,
+            "lon": 10.7586588,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/817710373",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-9dca37bcaefe4e38",
@@ -587,7 +531,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-5045d442b35df3d5",
@@ -599,7 +543,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-24b6aa245294d3fc",
@@ -610,8 +554,15 @@
           "phone": "0457000091",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3177447,
+            "lon": 11.267547,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3930122501",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-2f59a5f280509e05",
@@ -622,8 +573,15 @@
           "phone": "045563034",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4581405,
+            "lon": 10.9470734,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/940251518",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-08cd7d88e08af179",
@@ -635,7 +593,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-378ad51d0f7fe7e4",
@@ -646,8 +604,15 @@
           "phone": "0457134183",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3263975,
+            "lon": 11.0899925,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3937670686",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a43f3fe5829bbf37",
@@ -659,7 +624,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-7caef35c9862dfa9",
@@ -670,8 +635,15 @@
           "phone": "0456550781",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.5084012,
+            "lon": 11.2440633,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/6867727498",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "0f89f3d99bdf0a0b1a4ed9b39439f5688c40511eff6194269474d98583fe1d8f"
@@ -681,7 +653,7 @@
       "startsAt": "2026-12-25T08:00:00.000Z",
       "endsAt": "2026-12-27T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-13_Dalle-ore-9.00-del-25.12.2026-alle-ore-9.00-del-27.12.2026.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-37d42daa9cb785e0",
@@ -693,7 +665,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3229ff8d8944e07e",
@@ -705,7 +677,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a352c4745b59cf9c",
@@ -717,7 +689,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-5bfec0d480170cae",
@@ -729,7 +701,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3d89bcd29d96a188",
@@ -741,7 +713,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-2fb13d638318116a",
@@ -752,8 +724,15 @@
           "phone": "0457702255",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.5387707,
+            "lon": 10.8859859,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1824741594",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-b55be59afc0bb559",
@@ -764,8 +743,15 @@
           "phone": "0457255022",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.5752188,
+            "lon": 10.7096876,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/671620010",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f13412dc428cf900",
@@ -776,8 +762,15 @@
           "phone": "0457950024",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3487504,
+            "lon": 10.7368152,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/2125125136",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-90eca884e195bde4",
@@ -789,7 +782,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-dc65ef77f674b774",
@@ -800,8 +793,15 @@
           "phone": "045566577",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4443095,
+            "lon": 10.9627185,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1445549852",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-353ecec54ba89d9b",
@@ -813,7 +813,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d8cba50e739ea815",
@@ -824,8 +824,15 @@
           "phone": "0458521279",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3632353,
+            "lon": 10.9579464,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/12626589553",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d1c922d5fdeb305e",
@@ -836,8 +843,15 @@
           "phone": "0455862959",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3733159,
+            "lon": 10.9209247,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/7121750133",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "e013fc59f81c25ae3573d90592907f041f14c45e90dc5571424344f6b3f7eae8"
@@ -847,7 +861,7 @@
       "startsAt": "2026-12-27T08:00:00.000Z",
       "endsAt": "2026-12-29T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-14_Dalle-ore-9.00-del-27.12.2026-alle-ore-9.00-del-29.12.2026.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-fa9ad2ae1aca3fb0",
@@ -859,7 +873,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-099b3560ffc5031a",
@@ -871,7 +885,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d0c45b4394d0a00a",
@@ -883,7 +897,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-640c58694b73a940",
@@ -895,7 +909,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-771e68922afb438d",
@@ -906,8 +920,15 @@
           "phone": "0457900123",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3521526,
+            "lon": 10.8434656,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1804967650",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-ec84029733a26f93",
@@ -919,7 +940,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3b9e1d4a133ffb42",
@@ -931,7 +952,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-8e459cd3f195a88c",
@@ -943,7 +964,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-718d6a8bb6ae07fa",
@@ -955,7 +976,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d8ccc70106a78d9a",
@@ -967,7 +988,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-bb202118a7d528cd",
@@ -979,7 +1000,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-06063cf22800bc68",
@@ -990,8 +1011,15 @@
           "phone": "045542364",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3670081,
+            "lon": 10.9984267,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/6886488291",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "f9e7ba2cd297994f5c947bfc53e5087f459429dd7385c04785f368264ae3d0c9"
@@ -1001,7 +1029,7 @@
       "startsAt": "2026-12-29T08:00:00.000Z",
       "endsAt": "2026-12-31T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-15_Dalle-ore-9.00-del-29.12.2026-alle-ore-9.00-del-31.12.2026.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-95a6044cad39ed74",
@@ -1013,7 +1041,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-96ca5104d02e1be4",
@@ -1025,7 +1053,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-49bb818d6ece5225",
@@ -1037,7 +1065,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-5e7ee992e8cc8a35",
@@ -1049,7 +1077,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-5b4caae330715205",
@@ -1061,7 +1089,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f3953f5f39a2c8df",
@@ -1072,8 +1100,15 @@
           "phone": "0458342470",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4716947,
+            "lon": 10.9893919,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553671504",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-47a54a89ff136d16",
@@ -1085,7 +1120,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-c8d56da7f12e944a",
@@ -1097,7 +1132,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-e4c6687a08b4f8f2",
@@ -1108,8 +1143,15 @@
           "phone": "0457145219",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.2891297,
+            "lon": 11.0865609,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3928612452",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-244dc7923a802143",
@@ -1120,8 +1162,15 @@
           "phone": "0456704242",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4724333,
+            "lon": 10.8895432,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1433942676",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-cb0ec754f55c49ef",
@@ -1133,7 +1182,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-ded1409c697e47ad",
@@ -1145,7 +1194,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-389aa95d763a326f",
@@ -1156,8 +1205,15 @@
           "phone": "0456171552",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4178781,
+            "lon": 11.1528896,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/8333860546",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "1d104505fb84f22e9022a6d49b1118196e56bddfb89207aa01eed479a05a6dc4"
@@ -1167,7 +1223,7 @@
       "startsAt": "2026-12-31T08:00:00.000Z",
       "endsAt": "2027-01-02T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/08/verona-turni-16_Dalle-ore-9.00-del-31.12.2026-alle-ore-9.00-del-02.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-b565189217ede54c",
@@ -1179,7 +1235,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-433af01596e38bc7",
@@ -1191,7 +1247,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-50c1e77d4f4b0aed",
@@ -1203,7 +1259,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-c8e0f9afbe26b229",
@@ -1214,8 +1270,15 @@
           "phone": "044220358",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.1936397,
+            "lon": 11.309943,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3944457139",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-7a2ad1f3f02b7e8b",
@@ -1227,7 +1290,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-928268a0980bb2ad",
@@ -1239,7 +1302,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-4128f0a3e336d66e",
@@ -1251,7 +1314,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-7d14b021f6dc665c",
@@ -1262,8 +1325,15 @@
           "phone": "0457330355",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.229749,
+            "lon": 11.0159683,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3884967276",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-be4cc83eb8918f04",
@@ -1274,8 +1344,15 @@
           "phone": "0456103212",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3986264,
+            "lon": 11.3030585,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1802049741",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-ea7d39e77d60999f",
@@ -1287,7 +1364,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d212558ce71b6023",
@@ -1299,7 +1376,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1fb587fe32ddb544",
@@ -1311,7 +1388,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "7e655a92c7b85990b14dd4136b004eeaa0b397e40f607dc40be488e52df92262"
@@ -1321,7 +1398,7 @@
       "startsAt": "2027-01-02T08:00:00.000Z",
       "endsAt": "2027-01-04T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/01_Dalle-ore-9.00-del-02.01.2027-alle-ore-9.00-del-04.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-0e33cffb3b4f211e",
@@ -1332,8 +1409,15 @@
           "phone": "045576455",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4305104,
+            "lon": 10.9710141,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553776537",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-005ca175da90fb3c",
@@ -1345,7 +1429,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-689cc6bf89b8114f",
@@ -1357,7 +1441,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-2cc78bf0ea00a96d",
@@ -1369,7 +1453,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-add81f0985cd6de2",
@@ -1380,8 +1464,15 @@
           "phone": "0457650077",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.421829,
+            "lon": 11.1765643,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/11287157272",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-0803750cf480a2a1",
@@ -1393,7 +1484,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-206505dea38d29a9",
@@ -1405,7 +1496,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-6c7936d19fec9854",
@@ -1417,7 +1508,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-e05c555f682f3a00",
@@ -1429,7 +1520,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-c6289c7ff13469fa",
@@ -1440,8 +1531,15 @@
           "phone": "045526286",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4490327,
+            "lon": 11.0228498,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/2760125072",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-b4155af421ef76e0",
@@ -1453,7 +1551,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-45b6619d101e8d5b",
@@ -1465,7 +1563,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "324bc82c28bd80a7d132684390913bc6b4216a9ca3d101c6e2823488b4e9d618"
@@ -1475,7 +1573,7 @@
       "startsAt": "2027-01-04T08:00:00.000Z",
       "endsAt": "2027-01-06T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/02_Dalle-ore-9.00-del-04.01.2027-alle-ore-9.00-del-06.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-b1150aec75392fc5",
@@ -1486,8 +1584,15 @@
           "phone": "0458003372",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4463267,
+            "lon": 10.995097,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3226631845",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a37cd3a0dd6db739",
@@ -1498,8 +1603,15 @@
           "phone": "0458403706",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4472214,
+            "lon": 11.0305584,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3259460674",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-caae7b79bb12efdb",
@@ -1510,8 +1622,15 @@
           "phone": "0458007214",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4415829,
+            "lon": 10.9805236,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553777749",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-96250937e784dc01",
@@ -1523,7 +1642,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-b07c8b7cac435f14",
@@ -1535,7 +1654,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-797c0bd81167fea0",
@@ -1547,7 +1666,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-344430c86b8f98ac",
@@ -1558,8 +1677,15 @@
           "phone": "0457075122",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.6404382,
+            "lon": 11.0014151,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/2404915438",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-fdf10388ea4aa211",
@@ -1571,7 +1697,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-87c6d3999f44f93d",
@@ -1582,8 +1708,15 @@
           "phone": "0457236671",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.5538735,
+            "lon": 10.7844973,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/504685243",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a136ff0b19ad3e5c",
@@ -1595,7 +1728,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-31956eb677aa60bb",
@@ -1607,7 +1740,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-ce9c8e9e746c8788",
@@ -1619,7 +1752,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-fc9d75925f9b344e",
@@ -1631,7 +1764,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "5f56f934449e54b8be0dc154ff30aa86784ebc317ef4987d49851a604cf3cae9"
@@ -1641,7 +1774,7 @@
       "startsAt": "2027-01-06T08:00:00.000Z",
       "endsAt": "2027-01-08T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/03_Dalle-ore-9.00-del-06.01.2027-alle-ore-9.00-del-08.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-3067a8f85c896edd",
@@ -1652,8 +1785,15 @@
           "phone": "0458006264",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4431066,
+            "lon": 10.9974824,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1504936992",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f609366f03311991",
@@ -1664,8 +1804,15 @@
           "phone": "045941070",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4776452,
+            "lon": 10.947546,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553796278",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1312a48594c1c50a",
@@ -1677,7 +1824,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a266dd2df501c1cb",
@@ -1688,8 +1835,15 @@
           "phone": "044220584",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.1919193,
+            "lon": 11.307328,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3944457141",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-cc58cd1770a9585c",
@@ -1701,7 +1855,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-fe22c29c23b49c4e",
@@ -1713,7 +1867,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-86cccaaf6e8b8eec",
@@ -1725,7 +1879,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-ff5014902e6a6e23",
@@ -1736,8 +1890,15 @@
           "phone": "0457400042",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.7655722,
+            "lon": 10.8107895,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/276608071",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-9e4997d85b52b053",
@@ -1749,7 +1910,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a5baddcf1de9ce6f",
@@ -1761,7 +1922,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a94fc2aeeac1b9f6",
@@ -1772,8 +1933,15 @@
           "phone": "0457903623",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3581712,
+            "lon": 10.8386915,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3884614598",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-0074f462366eef16",
@@ -1784,8 +1952,15 @@
           "phone": "0456450826",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4379649,
+            "lon": 10.7586833,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/8992326017",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-7ec212efa8ae195d",
@@ -1796,8 +1971,15 @@
           "phone": "0459615643",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.5174714,
+            "lon": 10.9123071,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/7159255734",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "d343d395f5399c147bad8d7990c342ee65871335c4dc0a6e9493f11795ef3ebf"
@@ -1807,7 +1989,7 @@
       "startsAt": "2027-01-08T08:00:00.000Z",
       "endsAt": "2027-01-10T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/04_Dalle-ore-9.00-del-08.01.2027-alle-ore-9.00-del-10.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-e9f7184ee6968a37",
@@ -1818,8 +2000,15 @@
           "phone": "045574273",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.447541,
+            "lon": 10.9707386,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/940269148",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f7bed9c96508825e",
@@ -1830,8 +2019,15 @@
           "phone": "045550120",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4722243,
+            "lon": 11.0153349,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1437469687",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a4529ede2d4daccb",
@@ -1842,8 +2038,15 @@
           "phone": "0458000016",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4390236,
+            "lon": 10.9868261,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1390627861",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-fb47b2516f28d32d",
@@ -1855,7 +2058,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-44c7a8a5e75fb711",
@@ -1867,7 +2070,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-2fe9199d1cb7f2a3",
@@ -1879,7 +2082,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f57100ffd8517872",
@@ -1891,7 +2094,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-91557612f13c70b2",
@@ -1903,7 +2106,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-4f9e93c14938b1a0",
@@ -1915,7 +2118,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a8b8d308d22de3f3",
@@ -1927,7 +2130,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-9e7439e925b190e0",
@@ -1938,8 +2141,15 @@
           "phone": "0456574585",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4268518,
+            "lon": 10.7862931,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/2403657167",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-ed0f783edc8b849b",
@@ -1951,7 +2161,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "e1c7c7ee5efe979073664b7ab53c353d6d124e573ef85188560d666787efc4a3"
@@ -1961,7 +2171,7 @@
       "startsAt": "2027-01-10T08:00:00.000Z",
       "endsAt": "2027-01-12T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/05_Dalle-ore-9.00-del-10.01.2027-alle-ore-9.00-del-12.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-be7a4cb21ff0211d",
@@ -1972,8 +2182,15 @@
           "phone": "045594801",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4413869,
+            "lon": 10.9983384,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1359769366",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-45c282d929073550",
@@ -1984,8 +2201,15 @@
           "phone": "045500378",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4112762,
+            "lon": 10.9878979,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3898395673",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-afb5a3a92712d6a7",
@@ -1997,7 +2221,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d2970adc3c48469b",
@@ -2008,8 +2232,15 @@
           "phone": "0456111844",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3604901,
+            "lon": 11.2880664,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4005343526",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-14f071f23fef4113",
@@ -2021,7 +2252,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-9ba472a41273bff6",
@@ -2033,7 +2264,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-02208e06ee4c1299",
@@ -2045,7 +2276,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-2ee617ae994222d1",
@@ -2057,7 +2288,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a91a0ee0d933c003",
@@ -2069,7 +2300,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-364837000eccea8b",
@@ -2081,7 +2312,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d0de8ca707951bfd",
@@ -2092,8 +2323,15 @@
           "phone": "045550207",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4931073,
+            "lon": 11.0190926,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553772720",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-76e09ab603ecc826",
@@ -2105,7 +2343,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-c26b928106977cc4",
@@ -2117,7 +2355,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "8dad1a5b4670650165e18d2871409eb1a97e8a16b867323af5703792b41090ce"
@@ -2127,7 +2365,7 @@
       "startsAt": "2027-01-12T08:00:00.000Z",
       "endsAt": "2027-01-14T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/06_Dalle-ore-9.00-del-12.01.2027-alle-ore-9.00-del-14.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-43d4b6ca6f3938a9",
@@ -2138,8 +2376,15 @@
           "phone": "045596139",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4382732,
+            "lon": 10.9913928,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1536437459",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1cb476fbfbf34fef",
@@ -2150,8 +2395,15 @@
           "phone": "0458002138",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4391065,
+            "lon": 11.0040123,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1070821338",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a741cff8da1ee6eb",
@@ -2163,7 +2415,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-681024cee6494fe9",
@@ -2175,7 +2427,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-59a5babc03722d9d",
@@ -2187,7 +2439,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-4f1cb267f1ae59b9",
@@ -2198,8 +2450,15 @@
           "phone": "0457900068",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3520303,
+            "lon": 10.8442767,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1804966787",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-2abcc19d41827795",
@@ -2210,8 +2469,15 @@
           "phone": "045545054",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3803893,
+            "lon": 11.0477342,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3903164235",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-29ddf529c2c8ec19",
@@ -2223,7 +2489,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-6ebb890d9c76bfbd",
@@ -2235,7 +2501,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f28fc6dc91a8f258",
@@ -2246,8 +2512,15 @@
           "phone": "045501304",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4210689,
+            "lon": 10.9764794,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3815193960",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-97c4b7cdc5b85d7c",
@@ -2259,7 +2532,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-69939c6b9da4a160",
@@ -2271,7 +2544,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f74fe7cab810758f",
@@ -2283,7 +2556,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "ef0072464b02e641778954da69cf2f1b16692ca8e1147e49c59d5eb5f079ce92"
@@ -2293,7 +2566,7 @@
       "startsAt": "2027-01-14T08:00:00.000Z",
       "endsAt": "2027-01-16T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/07_Dalle-ore-9.00-del-14.01.2027-alle-ore-9.00-del-16.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-02b895e33acf7d9a",
@@ -2304,8 +2577,15 @@
           "phone": "0458003680",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4421032,
+            "lon": 10.993567,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553730528",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-cb83c421f8eb5df2",
@@ -2316,8 +2596,15 @@
           "phone": "045975292",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4337113,
+            "lon": 11.0428772,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3904412500",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3fcf2738d463fc63",
@@ -2328,8 +2615,15 @@
           "phone": "0458903636",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4469785,
+            "lon": 10.9443864,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553780565",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-751db9d9de787494",
@@ -2340,8 +2634,15 @@
           "phone": "045500387",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4150242,
+            "lon": 10.9900656,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3898395674",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-fac72788d1a6355d",
@@ -2353,7 +2654,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-8189ebc1086f897a",
@@ -2365,7 +2666,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-0c14d3e8917c0f54",
@@ -2377,7 +2678,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-0295d72eba454827",
@@ -2389,7 +2690,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-14efebcb5dfc67f1",
@@ -2401,7 +2702,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-06c3a02898c5cf08",
@@ -2412,8 +2713,15 @@
           "phone": "0457100035",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.2573181,
+            "lon": 11.1216699,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4016710070",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-524b6b76355bef44",
@@ -2425,7 +2733,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-edb30222cf5681cd",
@@ -2437,7 +2745,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "3d978975786cf4b6db74c5a9f495842fddb7ace3f8e943cb6158346d05e45bd9"
@@ -2447,7 +2755,7 @@
       "startsAt": "2027-01-16T08:00:00.000Z",
       "endsAt": "2027-01-18T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/08_Dalle-ore-9.00-del-16.01.2027-alle-ore-9.00-del-18.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-8c7ed9a8a4fdfbc6",
@@ -2458,8 +2766,15 @@
           "phone": "045595638",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4521857,
+            "lon": 10.899346,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1827288212",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3f728278b60846d3",
@@ -2470,8 +2785,15 @@
           "phone": "045973984",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4340535,
+            "lon": 11.0419288,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1495298997",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-7cfee05289adcde0",
@@ -2482,8 +2804,15 @@
           "phone": "045908600",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.5190584,
+            "lon": 11.0160348,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/592295631",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f31ffcf367749f75",
@@ -2495,7 +2824,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-f838b51d583d302b",
@@ -2507,7 +2836,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-01c4b6a1960206fd",
@@ -2519,7 +2848,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-023ccea2af817572",
@@ -2531,7 +2860,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-06a64121ee03ba32",
@@ -2543,7 +2872,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-9dcb6a728d4cec74",
@@ -2555,7 +2884,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-7e791a7e5c415e0f",
@@ -2566,8 +2895,15 @@
           "phone": "045953553",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4196851,
+            "lon": 10.9542918,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3139593353",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-aec5dcb2aa1e7e22",
@@ -2579,7 +2915,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3fda98774b6e8070",
@@ -2591,7 +2927,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "912be876a290ddc5392e69869587a1e16ec98ee1aafd6980bf5660abe4dd48f8"
@@ -2601,7 +2937,7 @@
       "startsAt": "2027-01-18T08:00:00.000Z",
       "endsAt": "2027-01-20T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/09_Dalle-ore-9.00-del-18.01.2027-alle-ore-9.00-del-20.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-1bd47ed17079304b",
@@ -2613,7 +2949,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3ae3706df085f59e",
@@ -2625,7 +2961,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-53544dfddfbdf8b5",
@@ -2636,8 +2972,15 @@
           "phone": "0442601400",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.18728,
+            "lon": 11.3094125,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3948169303",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1afb51c7b56d2d2c",
@@ -2648,8 +2991,15 @@
           "phone": "0457450042",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.484867,
+            "lon": 11.2543974,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/13002108782",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-8156ebf41da05b56",
@@ -2661,7 +3011,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d6c2e70f9b1eaa9d",
@@ -2673,7 +3023,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-248e95e9eac3669d",
@@ -2685,7 +3035,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-8c3d527f806f2a1b",
@@ -2697,7 +3047,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1f9a8c6966400c36",
@@ -2708,8 +3058,15 @@
           "phone": "045912401",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4527106,
+            "lon": 11.0008908,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3884967273",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-49e1327e38c79a41",
@@ -2721,7 +3078,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-cde0b14a82469133",
@@ -2733,7 +3090,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-46dbb2a4c8539574",
@@ -2745,7 +3102,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-ccdf89d08405cea5",
@@ -2757,7 +3114,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "e18fabbf07ee716a6d6060d60fc3c70083a2b87e07e6d11d913da67dcb41593a"
@@ -2767,7 +3124,7 @@
       "startsAt": "2027-01-20T08:00:00.000Z",
       "endsAt": "2027-01-22T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/10_Dalle-ore-9.00-del-20.01.2027-alle-ore-9.00-del-22.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-c89a92b3dbaf80ed",
@@ -2778,8 +3135,15 @@
           "phone": "0458005427",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4366573,
+            "lon": 10.9911096,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/9051815490",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-8b61b80c0c7e0b86",
@@ -2790,8 +3154,15 @@
           "phone": "045574192",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4432829,
+            "lon": 10.97108,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/273484864",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-232daf11542f2127",
@@ -2803,7 +3174,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-cbb43dde9fe27857",
@@ -2814,8 +3185,15 @@
           "phone": "0442640093",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.24086,
+            "lon": 11.3381755,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3944457140",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-307a14d38136552e",
@@ -2827,7 +3205,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d22ddb1093d526d4",
@@ -2839,7 +3217,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-0b6e57817d895edf",
@@ -2851,7 +3229,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-47ca9b171d1bfbfb",
@@ -2863,7 +3241,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-9cf86ffbd337f001",
@@ -2874,8 +3252,15 @@
           "phone": "0458349619",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4652913,
+            "lon": 10.9752974,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553746170",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-78c3391692bf887b",
@@ -2886,8 +3271,15 @@
           "phone": "0457550582",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4401265,
+            "lon": 10.6861229,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3884525562",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-8e8eab622d0e4a71",
@@ -2899,7 +3291,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-b8bb682292220f78",
@@ -2911,7 +3303,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "b0a333481699f3798767eaef20f460eb1bc8cd927d1422b7418479e4395dea62"
@@ -2921,7 +3313,7 @@
       "startsAt": "2027-01-22T08:00:00.000Z",
       "endsAt": "2027-01-24T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/11_Dalle-ore-9.00-del-22.01.2027-alle-ore-9.00-del-24.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-556fa42c157df1be",
@@ -2933,7 +3325,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1e4b469ec64c9ee8",
@@ -2945,7 +3337,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-69d0a00ce5c168fc",
@@ -2957,7 +3349,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-46c460360efa290e",
@@ -2968,8 +3360,15 @@
           "phone": "0457465049",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.5231557,
+            "lon": 11.2350426,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1936535612",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-ab5950db0f1308cd",
@@ -2980,8 +3379,15 @@
           "phone": "045513006",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3990596,
+            "lon": 10.9183344,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1899956919",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-eb54b2524f8ff62e",
@@ -2993,7 +3399,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-45023dc2528391e3",
@@ -3010,9 +3416,9 @@
             "source": "OpenStreetMap contributors",
             "sourceUrl": "https://www.openstreetmap.org/node/385661083",
             "match": "unique-address-city",
-            "checkedAt": "2026-10-22T06:27:39.493Z"
+            "checkedAt": "2026-12-19T10:08:33.863Z"
           },
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-26ff094ffdaa1cf9",
@@ -3024,7 +3430,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-6d6419675b084295",
@@ -3036,7 +3442,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-4ec840ee7ceecdcf",
@@ -3048,7 +3454,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-57940bd0979f313d",
@@ -3059,8 +3465,15 @@
           "phone": "045912867",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4493819,
+            "lon": 10.9798366,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/2017110630",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-6acd38c235999ba2",
@@ -3072,7 +3485,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "7d51b0fd8d8094c639dec4caf0d2b1ed1774db252d1f03009f8078147be2775d"
@@ -3082,7 +3495,7 @@
       "startsAt": "2027-01-24T08:00:00.000Z",
       "endsAt": "2027-01-26T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/12_Dalle-ore-9.00-del-24.01.2027-alle-ore-9.00-del-26.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-83d809030e765187",
@@ -3093,8 +3506,15 @@
           "phone": "045540463",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3893453,
+            "lon": 10.974996,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4553782731",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-56a8338170f3e5b0",
@@ -3106,7 +3526,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a6ecda5b5bff964a",
@@ -3118,7 +3538,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d5ea497062426b67",
@@ -3129,8 +3549,15 @@
           "phone": "0457363009",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3187281,
+            "lon": 10.9461217,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3884967275",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-0942c7779e70f865",
@@ -3142,7 +3569,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-af7f1fac716c02e6",
@@ -3154,7 +3581,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-84dd802dde9d58cf",
@@ -3166,7 +3593,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-befa61eb42335b58",
@@ -3178,7 +3605,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-c6c3f585c7f75af6",
@@ -3190,7 +3617,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-29a507790c198edd",
@@ -3207,9 +3634,9 @@
             "source": "OpenStreetMap contributors",
             "sourceUrl": "https://www.openstreetmap.org/node/667000717",
             "match": "unique-address-city",
-            "checkedAt": "2026-10-22T06:27:39.493Z"
+            "checkedAt": "2026-12-19T10:08:33.863Z"
           },
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3cd29721dc33caca",
@@ -3221,7 +3648,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-b3b65688646cd0df",
@@ -3232,8 +3659,15 @@
           "phone": "0454950692",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4399894,
+            "lon": 10.8659278,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/5308494809",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-62b797259d772d00",
@@ -3245,7 +3679,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "a899a95c268551d901f3bd3dccd37bbbe7582fe4bcfeb0b808509a3fa9a8f3b5"
@@ -3255,7 +3689,7 @@
       "startsAt": "2027-01-26T08:00:00.000Z",
       "endsAt": "2027-01-28T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/13_Dalle-ore-9.00-del-26.01.2027-alle-ore-9.00-del-28.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-a3a1e492e9e45319",
@@ -3267,7 +3701,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-792c60de13a7dfff",
@@ -3278,8 +3712,15 @@
           "phone": "044297026",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.2136657,
+            "lon": 11.2832434,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/way/208229950",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-31866ac5245a9cf2",
@@ -3291,7 +3732,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d2ea1e0f4e17ac30",
@@ -3302,8 +3743,15 @@
           "phone": "0457808030",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.5179247,
+            "lon": 11.1639713,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3993323651",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a1490a2c8dad971b",
@@ -3315,7 +3763,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-e07d39bec5453d50",
@@ -3326,8 +3774,15 @@
           "phone": "044285049",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3094638,
+            "lon": 11.3847375,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/4005343524",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d99bf84baf6e1996",
@@ -3338,8 +3793,15 @@
           "phone": "045584066",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4064361,
+            "lon": 10.9851698,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3898395672",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d3c14bb56ceb982c",
@@ -3351,7 +3813,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-df26d1df4f176886",
@@ -3363,7 +3825,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-42661988ad891021",
@@ -3375,7 +3837,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-105d689fe590c007",
@@ -3387,7 +3849,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-0fe2e892af7b8824",
@@ -3399,7 +3861,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "8dbf863aadf66196e84cfa5a50fae5670368b1c44a13b79009e0119626d16b2f"
@@ -3409,7 +3871,7 @@
       "startsAt": "2027-01-28T08:00:00.000Z",
       "endsAt": "2027-01-30T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/14_Dalle-ore-9.00-del-28.01.2027-alle-ore-9.00-del-30.01.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-cbd6c68eef27b9b7",
@@ -3421,7 +3883,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-8b79883f4cd4b960",
@@ -3432,8 +3894,15 @@
           "phone": "044292032",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.1209536,
+            "lon": 11.409772,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/2052483482",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-64079368b968cf19",
@@ -3444,8 +3913,15 @@
           "phone": "0456660006",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3415313,
+            "lon": 10.9983037,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3895466593",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-eaf8c80144acc7c6",
@@ -3457,7 +3933,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-3435b53dd38e7950",
@@ -3469,7 +3945,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-154fedd7c2eae722",
@@ -3480,8 +3956,15 @@
           "phone": "045567879",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4329532,
+            "lon": 10.971292,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/960122654",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-9561eef31167d40e",
@@ -3492,8 +3975,15 @@
           "phone": "0457940041",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3311377,
+            "lon": 10.7914414,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1261300090",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-d9c2bc2349cc7396",
@@ -3505,7 +3995,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-c2c41bdc4a11c961",
@@ -3517,7 +4007,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-49f2915c06b8682a",
@@ -3529,7 +4019,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-cca148e5f1e5685f",
@@ -3541,7 +4031,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-ed39f119e7ea74be",
@@ -3553,7 +4043,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "28a4b6972ccd56af0947cdcc95635398d86d1df7f6c3f17f69cb2080d28f45a4"
@@ -3563,7 +4053,7 @@
       "startsAt": "2027-01-30T08:00:00.000Z",
       "endsAt": "2027-02-01T08:00:00.000Z",
       "sourceUrl": "https://www.ordinefarmacisti.vr.it/wp-content/uploads/2026/12/15_Dalle-ore-9.00-del-30.01.2027-alle-ore-9.00-del-01.02.2027.pdf",
-      "checkedAt": "2026-12-17T11:03:36.451Z",
+      "checkedAt": "2026-12-19T10:08:33.863Z",
       "items": [
         {
           "id": "pharmacy-9e0242b4d47dddf3",
@@ -3575,7 +4065,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-5931f53dd791c1bd",
@@ -3587,7 +4077,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-c7f4924b44900c13",
@@ -3598,8 +4088,15 @@
           "phone": "045514029",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4333875,
+            "lon": 10.8894466,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/3371533266",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-51ddcfc4f714b56a",
@@ -3611,7 +4108,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-059f5a3026e6424a",
@@ -3622,8 +4119,15 @@
           "phone": "045976588",
           "scope": "city",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.4327988,
+            "lon": 11.0525162,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/1495298996",
+            "match": "unique-phone",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a7ffb4c8f8a17248",
@@ -3634,8 +4138,15 @@
           "phone": "0458520337",
           "scope": "province",
           "serviceMode": "unspecified",
-          "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "position": {
+            "lat": 45.3574734,
+            "lon": 10.9354956,
+            "source": "OpenStreetMap contributors",
+            "sourceUrl": "https://www.openstreetmap.org/node/2273133242",
+            "match": "unique-address-city",
+            "checkedAt": "2026-12-19T10:08:33.863Z"
+          },
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-8dbd205db1a8d925",
@@ -3647,7 +4158,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-fb659e56a2caafdd",
@@ -3659,7 +4170,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-c1afc1003ef2059b",
@@ -3671,7 +4182,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-5cdaf8c02e1a6064",
@@ -3683,7 +4194,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-1b8b2b360eed2ff8",
@@ -3695,7 +4206,7 @@
           "scope": "city",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         },
         {
           "id": "pharmacy-a6ea6d311ea25b34",
@@ -3707,7 +4218,7 @@
           "scope": "province",
           "serviceMode": "unspecified",
           "position": null,
-          "checkedAt": "2026-12-17T11:03:36.451Z"
+          "checkedAt": "2026-12-19T10:08:33.863Z"
         }
       ],
       "sha256": "3d5ded738943df119bbc266208cb3139742966a673b0eeae7f555fa28784452d"
