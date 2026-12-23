@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T02:27:34.845Z",
+  "checkedAt": "2026-12-23T11:32:43.917Z",
   "from": "2026-09-24",
   "to": "2026-12-23",
   "scope": "Prime due pagine per fonte, pubblicazioni negli ultimi 90 giorni. Non è un archivio completo.",
@@ -8,13 +8,13 @@
       "source": "notizie",
       "status": "ok",
       "count": 48,
-      "lastSuccessAt": "2026-12-23T02:27:34.845Z"
+      "lastSuccessAt": "2026-12-23T11:32:43.917Z"
     },
     {
       "source": "avvisi",
       "status": "ok",
       "count": 15,
-      "lastSuccessAt": "2026-12-23T02:27:34.845Z"
+      "lastSuccessAt": "2026-12-23T11:32:43.917Z"
     }
   ],
   "status": "ok"
