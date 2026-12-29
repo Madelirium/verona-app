@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.ordinefarmacisti.vr.it/turni-farmacie/",
-  "attemptedAt": "2026-12-28T13:13:50.071Z",
+  "attemptedAt": "2026-12-29T12:39:43.312Z",
   "status": "ok",
   "items": [
     {
@@ -116,10 +116,10 @@
   "error": null,
   "preservedPrevious": false,
   "coverage": {
-    "currentPeriodId": "turno-2026-12-27T08:00:00.000Z",
-    "startsAt": "2026-12-27T08:00:00.000Z",
+    "currentPeriodId": "turno-2026-12-29T08:00:00.000Z",
+    "startsAt": "2026-12-29T08:00:00.000Z",
     "endsAt": "2027-02-01T08:00:00.000Z",
-    "remainingHours": 834
+    "remainingHours": 811
   },
   "positionStatus": "cached"
 }
