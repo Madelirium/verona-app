@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-31T17:57:50.383Z",
-  "from": "2026-10-02",
-  "to": "2026-12-31",
+  "checkedAt": "2027-01-01T02:47:32.823Z",
+  "from": "2026-10-03",
+  "to": "2027-01-01",
   "scope": "Prime due pagine per fonte, pubblicazioni negli ultimi 90 giorni. Non è un archivio completo.",
   "sources": [
     {
       "source": "notizie",
       "status": "ok",
       "count": 48,
-      "lastSuccessAt": "2026-12-31T17:57:50.383Z"
+      "lastSuccessAt": "2027-01-01T02:47:32.823Z"
     },
     {
       "source": "avvisi",
